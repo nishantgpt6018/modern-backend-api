@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LearnDotnet.API/LearnDotnet.API.csproj" />
+    <Project Path="src/LearnDotnet.Application/LearnDotnet.Application.csproj" />
+    <Project Path="src/LearnDotnet.Domain/LearnDotnet.Domain.csproj" />
+    <Project Path="src/LearnDotnet.Infrastructure/LearnDotnet.Infrastructure.csproj" />
+  </Folder>
+</Solution>
